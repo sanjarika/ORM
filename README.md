@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-# Date: 30/11/2026
+# Date: 06/10/2026
 ## Reference no.: 26016005
 # AIM
 To develop a Django application to store and retrieve data from a bank loan database using Object Relational Mapping(ORM).
